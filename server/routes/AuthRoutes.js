@@ -1,5 +1,5 @@
 import express from "express";
-import { signup, login, getMe } from "../controller/Authcontroller.js";
+import { signup, login, getMe } from "../controller/AuthController.js";
 
 import { auth } from "../middleware/Auth.js";
 
