@@ -14,7 +14,6 @@ import MockRoutes from"./routes/MockRoutes.js"
 const app=express();
 app.use(express.json());
 app.use(cors({origin:process.env.CLIENT_URL,credentials:true,
-   allowedHeaders: ['Content-Type', 'Authorization'], 
 }));
  app.use("/api/auth",AuthRoutes);
 app.use("/api/interview",InterviewRoutes);
